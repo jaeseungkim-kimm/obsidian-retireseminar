@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "f306b45128ed9810",
+    "type": "split",
+    "children": [
+      {
+        "id": "d8de66a8cdff5195",
+        "type": "tabs",
+        "dimension": 63.00761421319797,
+        "children": [
+          {
+            "id": "446780cc77873cb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Phase1_기본환경설정_도구설치.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Phase1_기본환경설정_도구설치"
+            }
+          }
+        ]
+      },
+      {
+        "id": "d9dcba870388445a",
+        "type": "tabs",
+        "dimension": 36.99238578680203,
+        "children": [
+          {
+            "id": "2e1acb88e8d13c29",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "353de017d925f67e",
+    "type": "split",
+    "children": [
+      {
+        "id": "22992cdb910f2342",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "22bdea230aad37da",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "b7dd5e09af5ace52",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3a28855f8bd92205",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 203.5
+  },
+  "right": {
+    "id": "890d677d5ca61007",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ebb0c533c10a3db",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "76d9d40ab1d801f4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Phase1_기본환경설정_도구설치.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Phase1_기본환경설정_도구설치"
+            }
+          },
+          {
+            "id": "6b59a821dd5a961c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Phase1_기본환경설정_도구설치.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Phase1_기본환경설정_도구설치"
+            }
+          },
+          {
+            "id": "5c400eddeecb15ed",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9f889a4db43520e3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f3d08519355a3ee8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Phase1_기본환경설정_도구설치.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Phase1_기본환경설정_도구설치"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "446780cc77873cb4",
+  "lastOpenFiles": [
+    "Phase1_기본환경설정_도구설치.md",
+    "퇴직준비세미나_Phase1_사전과제_공지.md",
+    "커리큘럼_로드맵.png",
+    "Welcome.md"
+  ]
+}
